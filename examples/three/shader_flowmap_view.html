@@ -973,7 +973,7 @@
 
             static loadSVG = path => this.svgLoader.loadAsync(path);
 
-            static getViewSize = object => getViewSize(this.camera, object);
+            static getViewSize = offsetZ => getViewSize(this.camera, offsetZ);
         }
 
         class App {
